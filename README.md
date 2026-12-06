@@ -15,6 +15,10 @@ The game breaks any Tesla Coil that comes from a saved contraption, a copy-paste
 
 ## Install
 
+New to this? Start with [Getting started](https://github.com/m4bwav/people-playground-portal-kit/wiki/Getting-Started).
+
+You need [People Playground](https://github.com/m4bwav/people-playground-portal-kit/wiki/Install-People-Playground) 1.28 or later, on Steam (Windows).
+
 Subscribe on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3843796186), or copy the [`contraption/portal machine kit`](contraption/portal%20machine%20kit) folder into `People Playground/Contraptions/` in the game's install folder. It appears in the catalog's floppy-disk (contraptions) tab.
 
 Saved in game version 1.28.
@@ -34,6 +38,8 @@ Within about fifteen seconds a glowing ball grows between the tips and the porta
 ![The portal open](images/portal-open.jpg)
 
 ## If it doesn't work
+
+More checks, including a kit that does not show up in the game, are on the wiki's [Troubleshooting](https://github.com/m4bwav/people-playground-portal-kit/wiki/Troubleshooting) page.
 
 | What you see | Likely cause |
 |---|---|
